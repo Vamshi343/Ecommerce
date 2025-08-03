@@ -1,0 +1,39 @@
+/* AuthForm.css */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-color, #f5f5f5);
+}
+
+.auth-card {
+  background-color: var(--card-bg, #fff);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+label {
+  font-weight: 500;
+}
+
+input::placeholder {
+  color: #666;
+}
+
+/* Dark Mode */
+body.dark-mode .auth-wrapper {
+  --bg-color: #121212;
+}
+body.dark-mode .auth-card {
+  --card-bg: #1f1f1f;
+}
+body.dark-mode input,
+body.dark-mode label {
+  color: #f0f0f0;
+}
+body.dark-mode input::placeholder {
+  color: #aaa;
+}

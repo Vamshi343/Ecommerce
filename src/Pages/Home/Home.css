@@ -1,0 +1,85 @@
+/* Home.css */
+
+h2 {
+  font-weight: bold;
+  color: var(--heading-color, #333);
+}
+
+.category-section {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 1rem;
+}
+
+.category-section::-webkit-scrollbar {
+  display: none;
+}
+
+.category-card {
+  display: flex;
+  margin-right: 15px;
+}
+
+/* 🔲 Add spacing between icons */
+.category-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2rem; /* ✅ Add spacing between categories */
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 0.75rem 1rem;
+  scroll-behavior: smooth;
+}
+
+.category-strip img.category-icon {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border: 2px solid #ddd;
+  transition: 0.3s;
+}
+
+.category-strip img.category-icon:hover {
+  transform: scale(1.1);
+  border-color: #007bff;
+}
+
+.category-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  transition: transform 0.3s ease;
+}
+
+.category-icon:hover {
+  transform: scale(1.05);
+  border-color: #007bff;
+}
+
+/* 🔍 Search Bar Styling */
+.search-bar input {
+  font-size: 1.1rem;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* 🌑 Dark Mode */
+body.dark-mode h2 {
+  --heading-color: #f0f0f0;
+}
+
+body.dark-mode .category-strip {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+body.dark-mode .category-icon {
+  border-color: #444;
+}
+
+body.dark-mode .category-icon:hover {
+  border-color: #00bfff;
+}

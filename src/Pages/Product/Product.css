@@ -1,0 +1,36 @@
+.ProductPage {
+  min-height: 100vh;
+  display: flex;
+}
+
+.halfDiv {
+  width: 50%;
+}
+
+.productImagesDiv {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+.productInfoDiv {
+  height: 100vh;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+.carousel-image-wrapper {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
